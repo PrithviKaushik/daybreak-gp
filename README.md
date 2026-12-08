@@ -161,8 +161,6 @@ The repository structure will evolve as the modelling and engineering components
 - [ ] Reproducible inference pipeline.
 - [ ] Final analysis and documentation.
 
-**Target completion:** 14 November 2026.
-
 ## References
 
 1. Paciorek, C. J., & Schervish, M. J. (2003). *Nonstationary covariance functions for Gaussian process regression*. Advances in Neural Information Processing Systems (NeurIPS).
